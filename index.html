@@ -170,10 +170,11 @@ body.lo:has(#gate[data-k=ld]){padding:0!important}body.lo:has(#gate[data-k=ld]) 
 @keyframes ldi{from{opacity:0;transform:translateY(-70px) rotate(-10deg)}}@keyframes ldh{0%,45%,100%{transform:none}18%{transform:translateY(-7px) rotate(2deg)}30%{transform:translateY(2px) scale(1.03,.97)}}
 .ldt{margin:0;text-align:center;font-size:17px;font-weight:600;color:var(--deep);animation:fd .5s .5s both}.ldt small{display:block;margin-top:6px;font-size:14px;font-weight:500;color:var(--mut);animation:fd .6s 8s both}@keyframes fd{from{opacity:0}}
 body:not(.lo) #v,body:not(.lo) header,body:not(.lo) #who{animation:fd .35s}
+.ldt{font-size:26px;font-weight:700;line-height:1.2;color:var(--ink)}.ldt span{display:block;margin-top:4px;font-size:15px;font-weight:500;color:var(--mut)}.ldt small{margin-top:16px}
 </style>
 <main class="w" id="v"></main><nav aria-label="Розділи"><div id="nav"></div></nav><dialog id="dlg"></dialog><div id="pal" role="alert" hidden></div><div id="toast" role="status" hidden></div>
 <section id="gate" hidden></section>
-<script>const UPV="1c2339327b";window.UPAPP=UP=>{
+<script>const UPV="6c6daba3c2";window.UPAPP=UP=>{
 const $=i=>document.getElementById(i),TO=document.getElementById('toast'),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},dw=s=>(D(s).getDay()+6)%7,mon=s=>plus(s,-dw(s)),nf=n=>Math.round(n).toLocaleString('uk-UA'),money=n=>nf(n)+'\u00a0₴',dm=s=>s.slice(8)+'.'+s.slice(5,7),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const DN=['Понеділок','Вівторок','Середа','Четвер','П’ятниця','Субота','Неділя'],DS=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'],MG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],MN=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
 const pl=(n,a,b,c)=>{const x=n%100,y=n%10;return n+' '+(x>10&&x<15?c:y==1?a:y>1&&y<5?b:c)};
@@ -785,7 +786,7 @@ no:()=>`<h2>Доступу ще немає</h2><p>Ви увійшли як <b>${
 er:()=>`<h2>Не вдалося відкрити</h2><button type="button" class="p" data-s="go">Спробувати ще раз</button><button type="button" class="lk" data-s="out">Вийти</button>`,
 im:()=>`<h2>База ще порожня</h2><p class="mut">Виберіть файл із даними, який вам надіслав Claude. Це робиться один раз.</p><label>Файл із даними<input id="lf" name="f" type="file" accept=".json,application/json" required></label><button class="p">Завантажити</button><button type="button" class="lk" data-s="out">Вийти</button>`,
 wt:()=>`<h2>Заповнення</h2><p class="mut">Керівниця або адміністратор ще не заповнили графік. Зайдіть пізніше.</p><button type="button" class="p" data-s="out">Вийти</button>`,
-ld:()=>`<div class="ldb" aria-hidden="true">${['','P','U',''].map((t,i)=>`<i style="--i:${i}"><b>${t}</b></i>`).join('')}</div><p class="ldt" role="status">Складаємо графік<small>Ще трохи, інтернет сьогодні повільний</small></p>`};
+ld:()=>`<div class="ldb" aria-hidden="true">${['','P','U',''].map((t,i)=>`<i style="--i:${i}"><b>${t}</b></i>`).join('')}</div><p class="ldt" role="status" aria-label="Завантаження">Unique People<span>Академія розвитку дитини</span><small>Ще трохи, інтернет сьогодні повільний</small></p>`};
 const show=(k,m='')=>{document.body.classList.add('lo');const g=$('gate');g.hidden=false;g.dataset.k=k;g.innerHTML=`<form novalidate-x>${FR[k]()}<p class="neg" role="alert" id="lg">${esc(m)}</p></form>`};
 const boot=async()=>{show('ld');try{await fresh();const me=(await api('people?select=*&email=eq.'+encodeURIComponent(String(ses.e).toLowerCase())))[0];if(!me||!me.active)return show('no');const m=await load();if(![...m.values()].some(x=>x.k=='spec'))return show(me.role=='spec'?'wt':'im');
 const conf=i=>m.get('conf|'+i)?.d||{},tb=m.get('tariff|base')?.d||{};UP={me,api,load,news,log,first:m,conf,tb,col:{},out,pass:()=>{location.hash='pw';show('pw')}};document.body.classList.remove('lo');$('gate').hidden=true;window.UPAPP(UP)}catch(e){if(e.out)return show('in',e.msg||'');show('er',e.msg||'Щось пішло не так');console.error(e)}};
