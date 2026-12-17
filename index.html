@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk"><head><meta charset="utf-8"><title>Графік і кошти</title>
+<html lang="uk" class="v2"><head><meta charset="utf-8"><title>Графік і кошти</title>
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="yarlyk-180.png"><link rel="icon" href="yarlyk-192.png"><meta name="apple-mobile-web-app-title" content="Unique People"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#e9f3f0"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0b1718">
 <script>(()=>{const M=matchMedia('(prefers-color-scheme:dark)'),get=()=>{try{return localStorage['up-th']||''}catch{return''}},put=()=>{const t=get(),d=t?t=='dark':M.matches,h=document.documentElement;h.dataset.theme=d?'dark':'light';document.querySelectorAll('meta[name=theme-color]').forEach(x=>{x.removeAttribute('media');x.content=d?'#0c191b':'#e6f2ee'})};window.UPTH={get,set:v=>{try{v?localStorage['up-th']=v:delete localStorage['up-th']}catch{}put()}};put();M.addEventListener?.('change',put)})()</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -167,7 +167,7 @@ html{overscroll-behavior-y:none}nav{bottom:max(10px,calc(env(safe-area-inset-bot
 </style>
 <main class="w" id="v"></main><nav aria-label="Розділи"><div id="nav"></div></nav><dialog id="dlg"></dialog><div id="pal" role="alert" hidden></div><div id="toast" role="status" hidden></div>
 <section id="gate" hidden></section>
-<script>const UPV="b9e6bb2748";window.UPAPP=UP=>{
+<script>const UPV="a30bc3a5ee";window.UPAPP=UP=>{
 const $=i=>document.getElementById(i),TO=document.getElementById('toast'),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},dw=s=>(D(s).getDay()+6)%7,mon=s=>plus(s,-dw(s)),nf=n=>Math.round(n).toLocaleString('uk-UA'),money=n=>nf(n)+'\u00a0₴',dm=s=>s.slice(8)+'.'+s.slice(5,7),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const DN=['Понеділок','Вівторок','Середа','Четвер','П’ятниця','Субота','Неділя'],DS=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'],MG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],MN=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
 const pl=(n,a,b,c)=>{const x=n%100,y=n%10;return n+' '+(x>10&&x<15?c:y==1?a:y>1&&y<5?b:c)};
