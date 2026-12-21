@@ -183,10 +183,11 @@ button.kcb{background:var(--kc)!important;border:1.5px solid color-mix(in srgb,v
 .pstb{box-sizing:border-box;max-width:100%}.pstb>span{flex:1 1 auto;min-width:0}.pstb>i{flex:0 0 auto;white-space:nowrap}.pstb b{overflow-wrap:anywhere}
 @media(min-width:700px){.ovw.cmp:not(.wk5) .ob{font-size:11px;padding:1px 3px 1px 5px}}@media(min-width:700px) and (max-height:900px){.ovw.cmp:not(.wk5) .ob{font-size:10.5px}}
 .ovw.wide .ob{font-size:clamp(10px,.93vw,12px);padding-left:4px;line-height:1.15}.ovw.wide .ob small{font-size:clamp(9.5px,.85vw,11px)}.ovw.wide .ob.og{font-size:clamp(9.5px,.88vw,11px)}
+.ovw.wide .ob[data-a=les]>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;max-width:100%}
 </style>
 <main class="w" id="v"></main><nav aria-label="Розділи"><div id="nav"></div></nav><dialog id="dlg"></dialog><div id="pal" role="alert" hidden></div><div id="toast" role="status" hidden></div>
 <section id="gate" hidden></section>
-<script>const UPV="94e7c1903f";window.UPAPP=UP=>{
+<script>const UPV="3c8a4d5bf9";window.UPAPP=UP=>{
 const $=i=>document.getElementById(i),TO=document.getElementById('toast'),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},dw=s=>(D(s).getDay()+6)%7,mon=s=>plus(s,-dw(s)),nf=n=>Math.round(n).toLocaleString('uk-UA'),money=n=>nf(n)+'\u00a0₴',dm=s=>s.slice(8)+'.'+s.slice(5,7),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const DN=['Понеділок','Вівторок','Середа','Четвер','П’ятниця','Субота','Неділя'],DS=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'],MG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],MN=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
 const pl=(n,a,b,c)=>{const x=n%100,y=n%10;return n+' '+(x>10&&x<15?c:y==1?a:y>1&&y<5?b:c)};
