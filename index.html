@@ -187,7 +187,7 @@ button.kcb{background:var(--kc)!important;border:1.5px solid color-mix(in srgb,v
 </style>
 <main class="w" id="v"></main><nav aria-label="Розділи"><div id="nav"></div></nav><dialog id="dlg"></dialog><div id="pal" role="alert" hidden></div><div id="toast" role="status" hidden></div>
 <section id="gate" hidden></section>
-<script>const UPV="3c8a4d5bf9";window.UPAPP=UP=>{
+<script>const UPV="31e5d82028";window.UPAPP=UP=>{
 const $=i=>document.getElementById(i),TO=document.getElementById('toast'),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},dw=s=>(D(s).getDay()+6)%7,mon=s=>plus(s,-dw(s)),nf=n=>Math.round(n).toLocaleString('uk-UA'),money=n=>nf(n)+'\u00a0₴',dm=s=>s.slice(8)+'.'+s.slice(5,7),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const DN=['Понеділок','Вівторок','Середа','Четвер','П’ятниця','Субота','Неділя'],DS=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'],MG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],MN=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
 const pl=(n,a,b,c)=>{const x=n%100,y=n%10;return n+' '+(x>10&&x<15?c:y==1?a:y>1&&y<5?b:c)};
@@ -202,7 +202,7 @@ const SH={plan:'',done:'✓ відбулося',early:'скасовано заз
 const T0=()=>[],HOW=['Готівка','Розрахунковий рахунок'],FLOAT=UP.tb.FLOAT||0,CN=UP.tb.CN||{},ONE=UP.tb.ONE||0,GP=UP.tb.GP||{},GI=UP.tb.GI||{},SV=UP.tb.SV||[];
 const KN=[],NA=0,KL=[],PAL=[],XL=UP.conf('arch').x||{},GN=UP.conf('gn').v||[],GD=UP.conf('gd').x||{},RD=UP.conf('rd').x||{},AV={},VC={};for(const x of UP.first.values())if(x.k=='card'){const n=UP.first.get('spec|'+x.i)?.d.n;if(x.d.av)AV[n]=x.d.av;if(x.d.c)VC[n]=x.d.c}
 const A0=UP.conf('base').na||0,ki=k=>k<A0?k:k+1000;
-const GE=UP.conf('ge').v||{},gofC=(d,i)=>gof(d,i).filter(g=>!GE[g[3]]),GC=UP.conf('gc').v||{},gcD=()=>{for(const x of document.querySelectorAll('[data-a=gact][data-n]')){const c=GC[x.dataset.n];if(c){x.style.setProperty('background',soft(c),'important');x.style.setProperty('border-color',soft(c),'important')}}};
+const GE=UP.conf('ge').v||{},gofC=(d,i)=>gof(d,i).filter(g=>!GE[g[3]]),GC=UP.conf('gc').v||{},gcD=()=>{for(const x of document.querySelectorAll('[data-a=gact][data-n]')){const c=GC[x.dataset.n];if(c){const bg=`light-dark(${soft(c)},color-mix(in srgb,${c} 38%,#13282a))`;x.style.setProperty('background',bg,'important');x.style.setProperty('border-color',bg,'important')}}};
 const KC=['#f4a259','#f6c445','#b5d86b','#6cc28a','#4fc1b9','#5aaee0','#7b8fe0','#a985d9','#e283c0','#ef7d7d','#c99a6b','#9aa7a5'];
 const NC=['#ffd9a8','#cfe8a9','#bfe3f5','#e6c9f0','#f7c6cf','#f5e58a'],syncK=()=>{KL.length=0;(S.NK||=[]).forEach((x,i)=>{KL[i]=KN[i]=x;PAL[i]=soft(UP.col[i]||NC[i%6])})};
 const hasC=s=>can()&&s>=0&&!!VC[SP[s]?.[0]],vca=s=>s>=0&&!SP[s]?.[4]?` data-a="fsc" data-d="${day}" data-s="${s}" data-i="${s}" role="button" tabindex="0" aria-label="День спеціаліста: ${SP[s][0]}"`:'';
