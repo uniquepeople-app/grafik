@@ -187,7 +187,7 @@ button.kcb{background:var(--kc)!important;border:1.5px solid color-mix(in srgb,v
 </style>
 <main class="w" id="v"></main><nav aria-label="Розділи"><div id="nav"></div></nav><dialog id="dlg"></dialog><div id="pal" role="alert" hidden></div><div id="toast" role="status" hidden></div>
 <section id="gate" hidden></section>
-<script>const UPV="31e5d82028";window.UPAPP=UP=>{
+<script>const UPV="9be966318d";window.UPAPP=UP=>{
 const $=i=>document.getElementById(i),TO=document.getElementById('toast'),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)},dw=s=>(D(s).getDay()+6)%7,mon=s=>plus(s,-dw(s)),nf=n=>Math.round(n).toLocaleString('uk-UA'),money=n=>nf(n)+'\u00a0₴',dm=s=>s.slice(8)+'.'+s.slice(5,7),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const DN=['Понеділок','Вівторок','Середа','Четвер','П’ятниця','Субота','Неділя'],DS=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'],MG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],MN=['січень','лютий','березень','квітень','травень','червень','липень','серпень','вересень','жовтень','листопад','грудень'];
 const pl=(n,a,b,c)=>{const x=n%100,y=n%10;return n+' '+(x>10&&x<15?c:y==1?a:y>1&&y<5?b:c)};
